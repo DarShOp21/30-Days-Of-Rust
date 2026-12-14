@@ -1,0 +1,1 @@
+/home/darshan/Desktop/LEARNINGSS/30-Days-Of-Rust/02_Variables,\ DataTypes/exercises/target/debug/exercises: /home/darshan/Desktop/LEARNINGSS/30-Days-Of-Rust/02_Variables,\ DataTypes/exercises/src/main.rs
