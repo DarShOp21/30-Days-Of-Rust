@@ -22,3 +22,7 @@ Thumbs.db
 
 # Logs
 *.log
+<<<<<<< HEAD
+=======
+
+>>>>>>> 90d5f08 (ignore rust build artifacts)
