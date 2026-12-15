@@ -30,10 +30,44 @@ fn main() {
      * Make it your own!
      *
      */ 
-    
     let name: String = read_input("What is your name? ");
-    let x: i32 = read_input("Enter a number: ");
+    let age: i32 = read_input("What is your age? ");
 
-    println!("{} input {}!", name, x);
+    if age >= 21{
+        println!("You can drink alcohol in Inida");
+    }else if age >= 18{
+        println!("You are an adult , but you cant drink alcohol");
+    }else{
+        println!("You are an minor");
+    }
 
+    let mut count = 0;
+
+    loop {
+        count+=1;
+        if count == 3{
+            println!("Breaking the loop at count 3");
+            break;
+        }
+    }
+
+    let mut num = 1;
+
+    while num <= 5{
+        println!("The number is : {}",num);
+        num+=1;
+    }
+
+    for num in 1..4 {
+        println!("Num: {}", num);
+    }
+
+    let traffic_light = "green";
+
+    match traffic_light {
+        "green" => println!("Go"),
+        "red" => println!("Stop"),
+        "yellow" => println!("Slow down"),
+        _ => println!("Invalid color")
+    }
 }
